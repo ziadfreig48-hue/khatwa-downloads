@@ -1,6 +1,6 @@
 {
-  "version": "2.3.0",
-  "versionCode": 4,
+  "version": "2.4.0",
+  "versionCode": 5,
   "apkUrl": "https://github.com/ziadfreig48-hue/khatwa-downloads/releases/latest/download/Khatwa.apk",
-  "notes": "تصميم موبايل جديد وأنيق: شريط سفلي عائم بأيقونات نظيفة + هيدر نحيف + جدول عادات مصغّر (هذا الأسبوع / الشهر كامل)."
+  "notes": "إظهار الجدول الشهري بالكامل + توقيع رسمي ثابت عشان التحديثات الجاية تنزل فوق التطبيق مباشرة بدون مسح."
 }
