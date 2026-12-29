@@ -1,6 +1,7 @@
 {
-  "version": "2.4.0",
-  "versionCode": 5,
-  "apkUrl": "https://github.com/ziadfreig48-hue/khatwa-downloads/releases/latest/download/Khatwa.apk",
-  "notes": "إظهار الجدول الشهري بالكامل + توقيع رسمي ثابت عشان التحديثات الجاية تنزل فوق التطبيق مباشرة بدون مسح."
+  "version": "2.4.3",
+  "versionCode": 8,
+  "apkUrl": "https://github.com/ziadfreig48-hue/khatwa-downloads/releases/download/v2.4.3/Khatwa-v2.4.3.apk",
+  "notes": "تحديث اختياري لإصلاح عرض العادات والمهام عند تأخر المزامنة، مع التحقق من التحديث داخل التطبيق.",
+  "sha256": "a3a9de52e3a710ede8323654e1470ed699a02c9689309ebdb55cdf2c953eb2c5"
 }
