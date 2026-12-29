@@ -1,7 +1,6 @@
 {
-  "version": "2.4.2",
-  "versionCode": 7,
-  "apkUrl": "https://github.com/ziadfreig48-hue/khatwa-downloads/releases/download/v2.4.2/Khatwa-v2.4.2.apk",
-  "notes": "تحديث اختياري: التحديثات القادمة من داخل التطبيق، والتحقق من سلامة الملف والتوقيع، وتحسينات الحماية.",
-  "sha256": "e02d662963bae080b4a30e1d0943ab45ec63a1fe2477ac1994f68c9ceb74336f"
+  "version": "2.4.0",
+  "versionCode": 5,
+  "apkUrl": "https://github.com/ziadfreig48-hue/khatwa-downloads/releases/latest/download/Khatwa.apk",
+  "notes": "إظهار الجدول الشهري بالكامل + توقيع رسمي ثابت عشان التحديثات الجاية تنزل فوق التطبيق مباشرة بدون مسح."
 }
